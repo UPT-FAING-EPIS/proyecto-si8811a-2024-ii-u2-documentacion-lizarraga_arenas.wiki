@@ -304,3 +304,5 @@ classDiagram
 ### Vista de Despliegue
 - Infraestructura basada en servidores cloud con alta disponibilidad.
 
+![image](https://github.com/user-attachments/assets/81af9d80-5ce0-4687-9dec-6fbcfa00ce19)
+
